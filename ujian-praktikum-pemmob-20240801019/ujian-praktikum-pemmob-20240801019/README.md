@@ -2,7 +2,7 @@
 
 | Data | Isi |
 |---|---|
-| Nama Lengkap | **ISI NAMA LENGKAP** |
+| Nama Lengkap | **Ellisa Bertua Sintauli sitorus** |
 | NIM | **20240801019** |
 | Kategori NIM | **Ganjil** |
 | Kelas | **ISI KELAS** |
