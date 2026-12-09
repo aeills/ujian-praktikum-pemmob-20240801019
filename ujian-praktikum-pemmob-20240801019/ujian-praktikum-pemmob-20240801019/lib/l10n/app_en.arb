@@ -1,0 +1,42 @@
+{
+  "@@locale": "en",
+  "appTitle": "Campus Events",
+  "enterPortal": "Enter Event Portal",
+  "register": "Register",
+  "cancelRegistration": "Cancel Registration",
+  "registrationSummary": "Registration Summary",
+  "studentName": "Student Name",
+  "enterStudentName": "Enter student name",
+  "studentNameRequired": "Student name must not be empty",
+  "eventName": "Event Name",
+  "description": "Description",
+  "joinedEvents": "Joined Events",
+  "location": "Location",
+  "darkMode": "Dark Mode",
+  "delete": "Delete",
+  "eventDetail": "Event Detail",
+  "profileSettings": "Profile & Settings",
+  "language": "Language",
+  "classLabel": "Class",
+  "nimCategory": "NIM Category",
+  "examPackage": "Exam Package",
+  "registered": "Registered",
+  "notRegistered": "Not registered",
+  "locationNotCaptured": "Location will be captured when you register",
+  "registerSuccess": "Registration successful",
+  "cancelSuccess": "Registration cancelled",
+  "deleteSuccess": "Event deleted",
+  "usingFallbackLocation": "(default campus location used)",
+  "requestFailed": "Request failed. Please check your connection and try again.",
+  "retry": "Retry",
+  "reload": "Reload from API",
+  "noEvents": "No events available",
+  "noJoinedEvents": "You have not joined any events yet",
+  "joinedOutOf": "{joined} of {total} events joined",
+  "@joinedOutOf": {
+    "placeholders": {
+      "joined": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  }
+}
